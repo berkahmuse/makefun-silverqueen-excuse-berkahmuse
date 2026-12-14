@@ -1,5 +1,10 @@
 # The Phone I'm Texting You On
 
+
+[![make.fun](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9.svg)](https://make.fun/c/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9)
+[![rank](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9/berkahmuse/makefun-silverqueen-excuse-berkahmuse/rank.svg)](https://make.fun/c/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9)
+[![reward](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9/berkahmuse/makefun-silverqueen-excuse-berkahmuse/reward.svg)](https://make.fun/c/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9)
+
 [![make.fun](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9.svg)](https://make.fun/c/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9)
 
 Entry for the make.fun competition
